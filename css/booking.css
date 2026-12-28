@@ -1,0 +1,43 @@
+/* Booking form styling */
+
+#bookingForm {
+  max-width: 600px;
+  background-color: var(--white-color);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Form labels */
+#bookingForm .form-label {
+  font-weight: bold;
+}
+
+/* Form fields */
+#bookingForm .form-control,
+#bookingForm .form-select {
+  padding: 12px;
+  border: 1px solid var(--secondary-color);
+  border-radius: 6px;
+}
+
+/* Booking button */
+#bookingForm button {
+  background-color: var(--accent-color);
+  color: var(--primary-color);
+  border: none;
+  padding: 12px;
+  font-weight: bold;
+}
+
+/* Button hover effect */
+#bookingForm button:hover {
+  background-color: var(--primary-color);
+  color: var(--white-color);
+}
+
+/* Booking message */
+#bookingMessage {
+  text-align: center;
+  font-weight: bold;
+}
