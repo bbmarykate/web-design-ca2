@@ -5,11 +5,12 @@
   <head>
     <meta charset="utf-8">
     <!--Add SEO-->
-    <meta name=" ">
+    <meta name="description" content="View the weekly timetable of classes at FLOW fitness Dublin. See class types, times, durations and instructors.">
     <title>FLOW Fitness Studio | Timetable</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/timetable.css">
   </head>
   
   <!--Body-->
@@ -48,12 +49,763 @@
 
     <!--Main-->
     <main>
-      
+      <!--Hero section-->
+      <section class="hero">
+        <div class="container">
+          <h1>Weekly Class Timetable</h1>
+          <p>add paragraph with some timetable info text</p>
+        </div>
+      </section>
+
+      <!--Timetable grid-->
+      <section class="timetable-grid">
+        <div class="container">
+
+          <div class="row gx-2">
+
+            <!--Monday cards-->
+            <div class="day-column col-lg" id="monday">
+              <h2 class="day-heading">Monday</h2>
+              <ol class="list-unstyled">
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>08:00</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>08:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>08:50</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>09:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>10:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Orla</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>12:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>12:45</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>13:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>15:50</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>18:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>19:45</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <!--Tuesday cards-->
+            <div class="day-column col-lg" id="tuesday">
+              <h2 class="day-heading">Tuesday</h2>
+              <ol class="list-unstyled">
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>08:00</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>08:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>08:50</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>09:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>10:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Orla</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>12:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>12:45</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>13:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>15:50</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>18:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>19:45</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <!--Wednesday cards-->
+            <div class="day-column col-lg" id="wednesday">
+              <h2 class="day-heading">Wednesday</h2>
+              <ol class="list-unstyled">
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>08:00</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>08:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>08:50</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>09:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>10:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Orla</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>12:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>12:45</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>13:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>15:50</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>18:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>19:45</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <!--Thursday cards-->
+            <div class="day-column col-lg" id="thursday">
+              <h2 class="day-heading">Thursday</h2>
+              <ol class="list-unstyled">
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>08:00</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>08:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>08:50</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>09:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>10:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Orla</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>12:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>12:45</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>13:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>15:50</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>18:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>19:45</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <!--Friday cards-->
+            <div class="day-column col-lg" id="friday">
+              <h2 class="day-heading">Friday</h2>
+              <ol class="list-unstyled">
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>08:00</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>08:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>08:50</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>09:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>10:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Orla</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>12:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>12:45</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>13:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>15:50</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>18:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>19:45</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <!--Saturday cards-->
+            <div class="day-column col-lg" id="saturday">
+              <h2 class="day-heading">Saturday</h2>
+              <ol class="list-unstyled">
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>08:00</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>08:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>08:50</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>09:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>10:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Orla</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>12:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>12:45</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>13:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>15:50</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>18:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>19:45</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+            <!--Sunday cards-->
+            <div class="day-column col-lg" id="sunday">
+              <h2 class="day-heading">Sunday</h2>
+              <ol class="list-unstyled">
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>08:00</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>08:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>08:50</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>09:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>10:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Orla</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>12:15</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Strength Training</h3>
+                    <p class="card-time"><time>12:45</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Pilates</h3>
+                    <p class="card-time"><time>13:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">John</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Spinning</h3>
+                    <p class="card-time"><time>15:50</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Charlie</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">Yoga</h3>
+                    <p class="card-time"><time>18:30</time></p>
+                    <p class="card-duration">45 mins</p>
+                    <p class="card-instructor">Sarah</p>
+                  </div>
+                </li>
+
+                <li class="card">
+                  <div class="card-body">
+                    <h3 class="card-title">HIIT</h3>
+                    <p class="card-time"><time>19:45</time></p>
+                    <p class="card-duration">30 mins</p>
+                    <p class="card-instructor">Anna</p>
+                  </div>
+                </li>
+              </ol>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
     </main>
     
     <!--Footer-->
-    
-      
         <footer class="row row-cols-1 row-cols-md-3 m-0">
         
           <div class="col mb-3">
@@ -80,8 +832,6 @@
         
         </footer>
       
-    
-
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
     <script src="js/script.js"></script>
   </body>
