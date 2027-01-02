@@ -1,3 +1,11 @@
+:root {
+  --primary-color: #242320;
+  --accent-color: #D4E879;
+  --background-color: #F5F1E8;
+  --secondary-color: #C9B8A3;
+  --white-color: #FFFFFF;
+}
+
 .card {
     margin-bottom: 6px;
     border-radius: 6px;
@@ -28,4 +36,20 @@
 
 .card-body {
     padding: 12px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 8px 12px;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    text-decoration: none;
+    border-radius: 12px;
+}
+.see-class-info {
+    text-align: center;    
+}
+
+.see-booking-page {
+    text-align: center;
 }
